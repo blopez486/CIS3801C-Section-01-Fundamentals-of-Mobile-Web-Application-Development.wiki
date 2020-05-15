@@ -1,0 +1,7 @@
+Welcome to the CIS3801C-Section-01-Fundamentals-of-Mobile-Web-Application-Development wiki!
++This is a mockup site of everything that was required of us in our assignments. The site is functional and you can scroll amongst different pages as well. The point of the site is to get a call to action which is for a customer to sign up to this example personal training business.
++Home Page-The home page is an introduction with the purpose being to introduce the customer to a personal trainer who is trying to sell their services. The navigation bar contains the home page, shop now, contact us, and testimonials page.
++Shop Now-The shop now page has one product card css that portrays buying the service, and the rest of the page contains information that would want customers to buy the product essentially.
++Contact Us- The contact us page looks different than the rest of the site, but it was essentially to demonstrate skills and learn different css skills while also completing the requirements of the assignments.
+Testimonials Page- What was said about the contact us page can also be said about the testimonials page. It looks different compared to the first two pages of the site, but it was to learn new css tricks and demonstrate skill.
++THANK YOU-That is all the pages, this semester has been very beneficial so, I would just like to say thank you!
